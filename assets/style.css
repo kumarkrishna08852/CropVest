@@ -1,0 +1,79 @@
+/* GLOBAL STYLE */
+body, h1, h2, h3, p, div {
+    color: white !important;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 40px 0;
+    background: #0d1117;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 22px;
+    opacity: 0.9;
+}
+
+/* SECTION TITLES */
+.section-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 36px;
+    color: white;
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.feature-card:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateY(-5px);
+}
+
+/* GALLERY IMAGES */
+img {
+    border-radius: 12px;
+    height: 180px !important;
+    object-fit: cover;
+}
+
+/* CTA SECTION */
+.cta-box {
+    text-align: center;
+    margin-top: 50px;
+    padding: 40px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    background: #00b894;
+    color: white !important;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.cta-button:hover {
+    background: #019875;
+}
